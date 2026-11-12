@@ -1,0 +1,30 @@
+# Stripe Provider Service
+
+## Project Overview
+This project focuses on integrating Stripe Checkout using Java and Spring Boot microservices.
+
+The Stripe Provider Service is responsible for communicating with the Stripe Payment Gateway and creating checkout sessions.
+
+## Technologies Used
+- Java 17
+- Spring Boot
+- Spring RestClient
+- REST APIs
+- Maven
+- Stripe API
+- Microservices Architecture
+
+## Architecture
+
+The current integration follows this flow:
+
+`Payment Validation Service → Stripe Provider Service → Stripe API`
+
+Inside the Stripe Provider Service:
+
+`Controller → Service → StripeClient → HttpServiceEngine → Stripe API`
+
+## Key Implementation Areas
+- Stripe Checkout Session API integration.
+- REST API communication using Spring RestClient.
+- Reusable HTTP communication through HttpService
