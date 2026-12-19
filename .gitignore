@@ -1,11 +1,22 @@
 # Maven
 **/target/
 
+# Java compiled files
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+
 # Secrets
 .env
 .env.*
 **/.env
 **/.env.*
+
+# Allow example environment files
+!.env.example
+!**/.env.example
 
 # Local configuration
 **/application-local.properties
@@ -20,9 +31,16 @@
 .classpath
 .project
 .settings/
+.mtj.tmp/
 
 # Logs
 *.log
+hs_err_pid*
+replay_pid*
 
-!.env.example
-!**/.env.example
+# BlueJ
+*.ctxt
+
+# Archives
+*.zip
+*.tar.gz
