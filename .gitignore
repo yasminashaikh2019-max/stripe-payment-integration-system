@@ -1,0 +1,28 @@
+# Maven
+**/target/
+
+# Secrets
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Local configuration
+**/application-local.properties
+**/application-dev.properties
+**/application-qa.properties
+**/application-uat.properties
+**/application-prod.properties
+
+# IDE
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+
+!.env.example
+!**/.env.example
